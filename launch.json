@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Metadata Stripper",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/bypass.py",
+            "args": ["/path/to/signed.jpg"]  // Optional: Pre-fill image path
+        }
+    ]
+}
